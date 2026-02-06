@@ -8,14 +8,12 @@ A simple React Todo App to add, delete, and manage tasks. Built with React, CSS,
 
 #What it does:
 
-#Add and delete tasks ✅
+# Developed a responsive To-Do web application using React.js, JavaScript, HTML, and CSS.
 
-#Simple and clean UI ✅
+# Implemented add, delete, and mark-as-complete functionality for tasks.
 
-#Fully functional using React and UUID for unique IDs ✅
+# Used localStorage to persist user tasks across sessions.
 
-#Check out the GitHub link to see the code and screenshots: [Your GitHub Link]
+# Practiced React hooks, state management, and component-based architecture.
 
-#This project helped me improve my React skills and learn component-based design.
-
-#ReactJS #WebDevelopment #30DayChallenge #CodingJourney #Projects
+# Designed a clean and modern UI, focusing on user-friendly experience.
