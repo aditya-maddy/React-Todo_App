@@ -1,21 +1,21 @@
-<<<<<<< HEAD
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
 # React-Todo_App
 A simple React Todo App to add, delete, and manage tasks. Built with React, CSS, and UUID for unique task IDs. Part of a 30-day coding challenge.
->>>>>>> d323bb8507540facd58fbf9fc8f2a4b1ca9c4e04
+
+#🚀 Project Complete – React Todo App (Day 2 of My 30-Day Challenge)
+
+#I just finished building my React Todo App as part of my 30-day coding challenge!
+
+#What it does:
+
+#Add and delete tasks ✅
+
+#Simple and clean UI ✅
+
+#Fully functional using React and UUID for unique IDs ✅
+
+#Check out the GitHub link to see the code and screenshots: [Your GitHub Link]
+
+#This project helped me improve my React skills and learn component-based design.
+
+#ReactJS #WebDevelopment #30DayChallenge #CodingJourney #Projects
